@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Typing Speed Calculator</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="container">
+<h1>Typing Speed Calculator</h1>
+
+
+<div class="text-box">
+<label>Text to type</label>
+<div id="targetText" class="target-text"></div>
+</div>
+
+
+<div class="input-area">
+<label>Start typing below — timing starts on your first keystroke</label>
+<textarea id="typingInput" placeholder="Type the text exactly as shown above..."></textarea>
+</div>
+
+
+<div class="progress">
+<div id="progressBar" class="progress-bar"></div>
+</div>
+<div id="progressText" class="progress-text"></div>
+
+
+<div class="stats">
+<div><span>Words:</span> <span id="wordCount">0</span></div>
+<div><span>WPM:</span> <span id="wpm">—</span></div>
+<div><span>Accuracy:</span> <span id="accuracy">—</span></div>
+<div><span>Elapsed:</span> <span id="elapsed">0:00.000</span></div>
+</div>
+
+
+<div class="buttons">
+<button id="restartBtn">Restart (same text)</button>
+<button id="newTextBtn">New random text</button>
+</div>
+
+
+<p class="note">Timing starts on first keystroke, stops when typed text matches exactly. Paste is disabled to ensure fairness.</p>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
